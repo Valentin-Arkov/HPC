@@ -8,6 +8,8 @@ High Performance Computing Training Materials.
 
 [Загрузка отчетов по ЛР - ссылки на XLSX в облаке](https://forms.yandex.ru/u/6ad70e81c45c07f94a3c7b04)
 
+[Опрос](https://forms.yandex.ru/u/6b18db2baeb352014821f2e9)
+
 ## Лекции
 
 [01 Введение](https://github.com/Valentin-Arkov/HPC/blob/main/files/HPC-L-01-Notes.pdf)
